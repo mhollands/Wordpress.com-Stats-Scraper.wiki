@@ -16,6 +16,6 @@
 ![Find an entry that says "visists?...", right-click, "copy", "Copy as cURL"](Wordpress.com-Stats-Scraper/Images/CopyAscUrl.png)
 
 4. Download and run the python script from this respository. It will ask you to paste what you just copied into the script. Then put in the dates between which you want to extract stats. **DO NOT GIVE ANYONE WHAT YOU JUST COPIED.**
-![Run the python script](Wordpress.com-Stats-Scraper/Images/Python-Script.png)
+![Run the python script](https://github.com/mhollands/Wordpress.com-Stats-Scraper/blob/master/Images/Python-Script.png)
 
 5. There should now be a file _stats.csv_ in the same directory as the script containing the stats.
