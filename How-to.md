@@ -13,7 +13,7 @@
 ![Right click "Inspect", "Network", "XHR"](Wordpress.com-Stats-Scraper/Images/Inspect.png)
 
 3. Find an entry that says "vists?...", right-click on it, "**copy**", "Copy as **cURL**".
-![Find an entry that says "visists?...", right-click, "copy", "Copy as cURL"](Wordpress.com-Stats-Scraper/Images/CopyAscUrl.png)
+![Find an entry that says "visists?...", right-click, "copy", "Copy as cURL"](https://github.com/mhollands/Wordpress.com-Stats-Scraper/blob/master/Images/CopyAscUrl.png)
 
 4. Download and run the python script from this respository. It will ask you to paste what you just copied into the script. Then put in the dates between which you want to extract stats. **DO NOT GIVE ANYONE WHAT YOU JUST COPIED.**
 ![Run the python script](https://github.com/mhollands/Wordpress.com-Stats-Scraper/blob/master/Images/Python-Script.png)
