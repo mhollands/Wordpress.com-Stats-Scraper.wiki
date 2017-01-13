@@ -7,10 +7,10 @@
 
 ###Let's do it
 1. Go to your Wordpress.com blog stats page using Google Chrome.
-![Visit your stats page](Wordpress.com-Stats-Scraper/Images/Stats-page.png)
+![Visit your stats page](https://github.com/mhollands/Wordpress.com-Stats-Scraper/blob/master/Images/Stats-page.png)
 
 2. Right-click anywhere and click "**Inspect**", the Elements panel with open up. Click "**Network**". Click "**XHR**". Then refresh the page. You should see a screen like this.
-![Right click "Inspect", "Network", "XHR"](Wordpress.com-Stats-Scraper/Images/Inspect.png)
+![Right click "Inspect", "Network", "XHR"](https://github.com/mhollands/Wordpress.com-Stats-Scraper/blob/master/Images/Inspect.png)
 
 3. Find an entry that says "vists?...", right-click on it, "**copy**", "Copy as **cURL**".
 ![Find an entry that says "visists?...", right-click, "copy", "Copy as cURL"](https://github.com/mhollands/Wordpress.com-Stats-Scraper/blob/master/Images/CopyAscUrl.png)
